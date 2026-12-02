@@ -5,7 +5,7 @@ on:
     branches:
       - main
       - parcial-2
-
+      - prueba-fallo-cicd-local
   pull_request:
     branches:
       - main
